@@ -1,0 +1,103 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Harindu Prasad — Computer Science Undergraduate, Full-Stack &amp; Systems">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="44" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="card-bg" x1="530" y1="34" x2="856" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161E2E" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0D1320" stop-opacity="0.96" />
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(90) scale(170 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 215) rotate(90) scale(140 240)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="rounded-dark">
+      <rect x="1" y="1" width="898" height="228" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded-dark)">
+    <!-- Canvas & subtle grid -->
+    <rect x="1" y="1" width="898" height="228" rx="16" fill="url(#bg-dark)" />
+    <rect x="1" y="1" width="898" height="228" fill="url(#grid-dark)" />
+
+    <!-- Soft ambient glows -->
+    <rect x="1" y="1" width="898" height="228" fill="url(#glow-cyan)" />
+    <rect x="1" y="1" width="898" height="228" fill="url(#glow-indigo)" />
+
+    <!-- Top accent bar -->
+    <rect x="44" y="1" width="220" height="2.5" fill="url(#accent-line)" />
+
+    <!-- Eyebrow status pill -->
+    <rect x="44" y="32" width="218" height="26" rx="13" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1" />
+    <circle cx="60" cy="45" r="4" fill="#34D399" />
+    <circle cx="60" cy="45" r="7" fill="#34D399" fill-opacity="0.22" />
+    <text x="74" y="49" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">SRI LANKA · CS UNDERGRAD</text>
+
+    <!-- Display title -->
+    <text x="44" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Harindu Prasad</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="135" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building practical, full-stack web applications</text>
+    <text x="44" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">and exploring how systems work under the hood.</text>
+
+    <!-- Focus pills -->
+    <rect x="44" y="176" width="88" height="26" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+    <text x="88" y="193" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Full-Stack</text>
+
+    <rect x="142" y="176" width="150" height="26" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+    <text x="217" y="193" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Software Architecture</text>
+
+    <rect x="302" y="176" width="124" height="26" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1" />
+    <text x="364" y="193" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Cloud &amp; DevOps</text>
+
+    <!-- Right-side terminal profile card -->
+    <rect x="524" y="30" width="336" height="172" rx="12" fill="url(#card-bg)" stroke="#334155" stroke-width="1" />
+    <line x1="524" y1="60" x2="860" y2="60" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Window chrome -->
+    <circle cx="543" cy="45" r="4" fill="#F87171" fill-opacity="0.85" />
+    <circle cx="557" cy="45" r="4" fill="#FBBF24" fill-opacity="0.85" />
+    <circle cx="571" cy="45" r="4" fill="#34D399" fill-opacity="0.85" />
+    <text x="588" y="49" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">harindu@dev — profile.yml</text>
+
+    <!-- Terminal content -->
+    <text x="542" y="84" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">$</text>
+    <text x="556" y="84" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">cat profile.yml</text>
+
+    <text x="542" y="110" fill="#818CF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">building:</text>
+    <text x="616" y="110" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">e-commerce &amp; collab apps</text>
+
+    <text x="542" y="133" fill="#818CF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">stack:</text>
+    <text x="616" y="133" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">Next.js · TS · Prisma · PG</text>
+
+    <text x="542" y="156" fill="#818CF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">systems:</text>
+    <text x="616" y="156" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">C / C++ · Java · Python</text>
+
+    <text x="542" y="179" fill="#818CF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">learning:</text>
+    <text x="616" y="179" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">DevOps · CI/CD · DistSys</text>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="898" height="228" rx="16" stroke="#30363D" stroke-width="1" />
+</svg>
